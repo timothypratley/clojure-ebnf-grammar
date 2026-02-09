@@ -12,7 +12,7 @@ Either require the parser:
 
 ```clojure
 (ns my.namespace
-  (:require [clojure.ebnf-grammar.parse :as p]))
+  (:require [clojure-ebnf-grammar.parse :as p]))
 
 (p/parse-clojure (slurp "my-file.clj"))
 ```
